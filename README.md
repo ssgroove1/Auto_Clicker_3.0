@@ -67,7 +67,6 @@ python main.py
 
 ```text
 Auto_Clicker_3.0/
-├── AutoClicker/
 ├── assets/
 ├── main.py
 ├── README.md
